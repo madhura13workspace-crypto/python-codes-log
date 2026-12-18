@@ -1,2 +1,10 @@
 # python-codes-log
 Python practice programs and exercises from bi-weekly coding sessions, organized by date.
+
+## Session Log
+
+| Date | Topics Covered | Key Files |
+| :--- | :--- | :--- |
+| `2026-12-06` | Basic output, variables, data types, user input/output, and basic addition | `Ganesh.py`, `demo.py`, `Variable.py`, `Type.py`, `inputoutput.py`, `Addition.py` |
+| `2026-12-12` | Arithmetic & input, division/modulo, `if`/`else` conditionals, `range()`, `for`/`while` loops, and `__name__` dunder variable | `function1.py`–`function4.py`, `if_else1.py`–`if_else4.py`, `range1.py`–`range4.py`, `for_loop1.py`, `while_demo1.py`, `dunder.py` |
+| `2026-12-13` | User-defined functions, custom modules & import styles, `__name__ == "__main__"` entry points, lists, indexing, and sequence types (`list`, `tuple`, `set`) | `User_Defined_Function1.py`–`7.py`, `Arithmetic.py`, `Module_Client1.py`–`4.py`, `ServerX.py`, `ClientX.py`, `List_Demo1.py`–`4.py`, `Sequence_Datatype.py` |
