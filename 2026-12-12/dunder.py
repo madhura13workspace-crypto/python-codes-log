@@ -1,0 +1,1 @@
+print(__name__)  #output is main if it is running by itself
