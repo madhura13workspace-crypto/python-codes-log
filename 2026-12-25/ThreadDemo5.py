@@ -1,0 +1,23 @@
+#checking speed of microprocessor
+
+def SumEven(No):
+    Sum=0
+    for i in range(2,No,2):
+        Sum=Sum+i
+    print("sum of even elemnets: ",Sum)  
+
+
+def SumOdd(No):
+    Sum=0
+    for i in range(1,No,2):
+        Sum=Sum+i
+    print("sum of even elemnets: ",Sum)      
+
+
+def main():
+    SumEven(900000000)
+    SumOdd(900000000)
+    
+
+if __name__=="__main__":
+    main()
